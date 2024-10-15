@@ -1,10 +1,10 @@
 # Architecture Diagram
 
 ## First Draft
-![image](https://github.com/Archie-Adams/larks/assets/43960346/5e9e2a6f-20b6-4155-bb4d-e4809eb86b43)
+![image](https://github.com/AyeshaRahman2002/larks/assets/43960346/5e9e2a6f-20b6-4155-bb4d-e4809eb86b43)
 
 ### Digitalised First Draft
-<img width="1493" alt="Screenshot 2024-03-18 at 19 48 02" src="https://github.com/Archie-Adams/larks/assets/124456828/ca08c36d-f07a-4a00-8e25-34452fdbf4af">
+<img width="1493" alt="Screenshot 2024-03-18 at 19 48 02" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/ca08c36d-f07a-4a00-8e25-34452fdbf4af">
 
 
 
@@ -39,7 +39,7 @@ In summary, the architecture facilitates structured development with automated t
 
 ## AWS Architecture
 
-<img width="1493" alt="Screenshot 2024-04-28 at 01 38 37" src="https://github.com/Archie-Adams/larks/assets/124456828/9ca8da92-5129-4d2d-86b3-ddded89c1e79">
+<img width="1493" alt="Screenshot 2024-04-28 at 01 38 37" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/9ca8da92-5129-4d2d-86b3-ddded89c1e79">
 
 ***
 ### AWS EC2 Instance:
