@@ -4,6 +4,8 @@ Please use the sidebar to navigate the wiki.
 
 ## Link to Backend (FLASK) - YEAR 2023
 
+(Please note that since the project duration is over, you will not be able to access the hosted links for backend)
+
 EC2 Instance - https://13.42.9.210/
 
 https://ec2-13-42-9-210.eu-west-2.compute.amazonaws.com/
