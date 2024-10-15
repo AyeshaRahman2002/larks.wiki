@@ -37,8 +37,8 @@
 
 [Multiple Databases](https://github.com/AyeshaRahman2002/larks/wiki/Multiple-Databases)
 
-[Testing your application on mobile using ngrok](https://github.com/Archie-Adams/larks/wiki/Testing-your-application-on-mobile%EF%80%BA-using-ngrok)
+[Testing your application on mobile using ngrok](https://github.com/AyeshaRahman2002/larks/wiki/Testing-your-application-on-mobile%EF%80%BA-using-ngrok)
 
 ## Meeting
 
-[Meeting Notes](https://github.com/Archie-Adams/larks/wiki/Meeting-notes-(2022))
+[Meeting Notes](https://github.com/AyeshaRahman2002/larks/wiki/Meeting-notes-(2022))
