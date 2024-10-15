@@ -2,7 +2,7 @@
 
 ## Architecture Diagram
 
-[Old Architecture Diagram (2022)](https://github.com/Archie-Adams/larks/wiki/Architecture-Diagram) 
+[Old Architecture Diagram (2022)](https://github.com/AyeshaRahman2002/larks/wiki/Architecture-Diagram) 
 
 [New Architecture Diagram (2023)](https://github.com/Archie-Adams/larks/wiki/New-Architecture-Diagram)
 
