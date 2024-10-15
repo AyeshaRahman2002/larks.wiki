@@ -1,5 +1,5 @@
 ## General Documentation
-[Architecture Diagram](https://github.com/Archie-Adams/larks/wiki/Architecture-Diagram) 
+[Architecture Diagram](https://github.com/AyeshaRahman2002/larks/wiki/Architecture-Diagram) 
 
 [Database Models](https://github.com/Archie-Adams/larks/wiki/Database-Models) 
 
