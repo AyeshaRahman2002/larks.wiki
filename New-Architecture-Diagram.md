@@ -1,7 +1,7 @@
 # Architecture Diagram
 
 ## First Draft
-![image](https://github.com/AyeshaRahman2002/larks/assets/43960346/5e9e2a6f-20b6-4155-bb4d-e4809eb86b43)
+![image](https://github.com/AyeshaRahman2002/larks/assets/313498773-5e9e2a6f-20b6-4155-bb4d-e4809eb86b43.png)
 
 ### Digitalised First Draft
 <img width="1493" alt="Screenshot 2024-03-18 at 19 48 02" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/ca08c36d-f07a-4a00-8e25-34452fdbf4af">
