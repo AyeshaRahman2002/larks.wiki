@@ -14,7 +14,7 @@ https://github.com/AyeshaRahman2002/larks/wiki/Flask-on-EC2
 
 To follow the process you must create an account on AWS and set up your location/region for the instance. To do this login to your account and at the top right corner choose your location.
 
-<img width="594" alt="ec2-region" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/adf56eef-67ed-4c45-8408-c90fdd98c74e">
+<img width="594" alt="ec2-region" src="assets/325359346-adf56eef-67ed-4c45-8408-c90fdd98c74e.png">
 
 ## Step 2: Creating a Ubuntu EC2 instance
 
@@ -22,13 +22,13 @@ To create an instance to deploy the backend on, follow the below process.
 
 ### 1. Start by going to the EC2 browser by searching it in the AWS search bar.
 
-<img width="949" alt="ec2" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/c4e13978-57dd-4c8b-8e47-7a61992265c0">
+<img width="949" alt="ec2" src="assets/325360124-c4e13978-57dd-4c8b-8e47-7a61992265c0.png">
 
 ### 2. EC2 dashboard and instance launch
 
 You should be able to see the below dashboard and to create an instance, click on the yellow button "Launch Instance".
 
-<img width="1006" alt="ec2-dashboard" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/9a4b8740-4d69-4aa2-a1f6-fa20f6ffaa4f">
+<img width="1006" alt="ec2-dashboard" src="assets/325361349-9a4b8740-4d69-4aa2-a1f6-fa20f6ffaa4f.png">
 
 ### 3. Naming your instance
 
@@ -38,7 +38,7 @@ Give a name to your instance, in this case we chose to name it 'LARKS'.
 
 After naming your instance, choose an AMI - Ubuntu in this process
 
-<img width="781" alt="choosing-AMI" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/6e81aa2b-be38-4aa6-b943-8efc1e07af49">
+<img width="781" alt="choosing-AMI" src="assets/325362425-6e81aa2b-be38-4aa6-b943-8efc1e07af49.png">
 
 ### 7. Instance type
 
@@ -50,9 +50,9 @@ If you don't have a key pair previously made, create a new key pair. Give it a n
 
 After creating the key pair, make sure to same the .pem file created in a secure location to allow you to ssh into the instance from your terminal on your device in the directory where the .pem file is saved.
 
-<img width="603" alt="create-key-pair" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/f50afd0f-2cec-48b8-90c0-98b045748275">
+<img width="603" alt="create-key-pair" src="assets/325364122-f50afd0f-2cec-48b8-90c0-98b045748275.png">
 
-<img width="779" alt="keypair" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/c44b3e45-9ccb-4878-bb3c-f77b9516471b">
+<img width="779" alt="keypair" src="assets/325364321-c44b3e45-9ccb-4878-bb3c-f77b9516471b.png">
 
 ### 7. Network Settings
 
@@ -62,13 +62,13 @@ Also make sure to tick all 3 boxes
 * Allow HTTPS traffic from the internet
 * Allow HTTP traffic from the internet
 
-<img width="777" alt="network-settings" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/4e678254-fc8f-49db-899a-7bff198bb89b">
+<img width="777" alt="network-settings" src="assets/325365386-4e678254-fc8f-49db-899a-7bff198bb89b.png">
 
 ### 8. Run the instance.
 
 After following all of the above steps, click on 'Launch instance' yellow button on the bottom-right corner of the page and check whether the instance is running.
 
-<img width="1551" alt="instance-running" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/05c746db-715b-4b3b-b057-58f7fa2cd652">
+<img width="1551" alt="instance-running" src="assets/325366334-05c746db-715b-4b3b-b057-58f7fa2cd652.png">
 
 We will be using the Public IPv4 address to test whether the backend is deployed on the instance correctly. You can view this on the instance summary.
 
