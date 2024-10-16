@@ -342,7 +342,7 @@ We followed the below process to do this:
 
 On the AWS search bar, search for CloudFront and go to its home page. It should look like below:
 
-<img width="1792" alt="cloudfront" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/5e07d28f-3156-42d1-8fe5-6551fbfdf474">
+<img width="1792" alt="cloudfront" src="assets/325776030-5e07d28f-3156-42d1-8fe5-6551fbfdf474.png">
 
 Click on the yellow 'Create Distribution' button
 
@@ -350,7 +350,7 @@ Click on the yellow 'Create Distribution' button
 
 Put the Public IPv4 DNS from your EC2 instance, here we had https://ec2-13-42-9-210.eu-west-2.compute.amazonaws.com/.
 
-<img width="607" alt="cloudfront2" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/65346569-92b6-43eb-ab3c-ab16a9fc653f">
+<img width="607" alt="cloudfront2" src="assets/325781637-65346569-92b6-43eb-ab3c-ab16a9fc653f.png">
 
 ### Step 2: Protocol
 
@@ -362,13 +362,13 @@ Change the Viewer protocol policy to Redirect HTTP to HTTPS and Allowed HTTP met
 
 We kept this to GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE
 
-<img width="628" alt="cloudfront3" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/4e355abd-6c62-41fa-8c31-c3017119cd0b">
+<img width="628" alt="cloudfront3" src="assets/325782321-4e355abd-6c62-41fa-8c31-c3017119cd0b.png">
 
 ### Step 4: Cache key and origin requests
 
 We kept CacheOptimised
 
-<img width="676" alt="cloudfront4" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/97a5f469-69c6-447b-ae30-c54fd3a0883f">
+<img width="676" alt="cloudfront4" src="assets/325782537-97a5f469-69c6-447b-ae30-c54fd3a0883f.png">
 
 ### Step 5: Web Application Firewall (WAF)
 
