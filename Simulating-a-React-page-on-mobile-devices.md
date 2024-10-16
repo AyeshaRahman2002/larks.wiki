@@ -10,7 +10,7 @@ Modern browsers like Google Chrome and Mozilla Firefox have built-in developer t
 - Click on the device toolbar icon or press `Ctrl`+`Shift`+`M` (`Cmd`+`Shift`+`M` on Mac).
 - Choose a device from the top bar or adjust the screen dimensions manually.
 
-![simulating mobile device using chrome](https://github.com/AyeshaRahman2002/larks/assets/116001224/1a0f4089-3917-4357-88ad-a4bb37e004a3)
+![simulating mobile device using chrome](assets/287314150-1a0f4089-3917-4357-88ad-a4bb37e004a3.jpg)
 
 ## 2. Mobile Device Emulation Software
 Use Android Emulator or iOS Simulator from Android Studio and Xcode, respectively, to run your React application in a simulated mobile OS environment.
