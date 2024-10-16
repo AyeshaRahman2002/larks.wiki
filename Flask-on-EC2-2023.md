@@ -257,7 +257,7 @@ This starts a new screen session, which can keep running in the background even 
 
 Once you type the above command and press enter, you will see the following screen
 
-<img width="1134" alt="Screenshot 2024-04-25 at 21 10 01" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/aca98a74-dfc1-4c1b-a42f-105c2400432a">
+<img width="1134" alt="Screenshot 2024-04-25 at 21 10 01" src="assets/325756991-aca98a74-dfc1-4c1b-a42f-105c2400432a.png">
 
 When you see this just press Enter and the screen shoud disappear. But this will have taken you out of your Flask virtual environment. 
 
