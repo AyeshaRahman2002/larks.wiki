@@ -32,4 +32,4 @@ The group work for this phase is meticulously planned and divided into multiple 
 2. **Backend Linking:** Establish a basic group architecture by linking the frontend and backend, ensuring seamless interaction between the two. This includes integrating basic features specific to each individual application, laying the foundation for a cohesive project structure.
 
 ## Front End Group Home Page
-<img width="1792" alt="Screenshot 2024-03-25 at 03 04 51" src="https://github.com/AyeshaRahman2002/larks/assets/124456828/b74c4589-4747-44d3-9180-50743a9f2629">
+<img width="1792" alt="Screenshot 2024-03-25 at 03 04 51" src="assets/316374686-b74c4589-4747-44d3-9180-50743a9f2629.png">
